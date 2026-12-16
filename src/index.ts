@@ -67,6 +67,7 @@ Hello\\! I am your automated moderator, designed to keep your community safe, cl
 
 _Developed by MRIXDU for @BGMIPOPULARITYOG_`;
 
+registerBroadcast(bot);
 bot.start((ctx) => ctx.replyWithMarkdownV2(HELP_TEXT));
 bot.help((ctx) => ctx.replyWithMarkdownV2(HELP_TEXT));
 
