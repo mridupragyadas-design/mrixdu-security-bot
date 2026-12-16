@@ -17,6 +17,8 @@ import { registerClean } from "./features/clean";
 import { registerAntiSpam } from "./features/antiSpam";
 import { registerStats } from "./features/stats";
 import { registerPin } from "./features/pin";
+import { registerBroadcast } from "./features/broadcast";
+
 
 const token = process.env.BOT_TOKEN;
 if (!token) {
